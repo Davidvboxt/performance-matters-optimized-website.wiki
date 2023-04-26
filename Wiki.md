@@ -31,6 +31,8 @@ Vervolgens plannen we voor de aankomende weken alle standups en reviews en notee
 
 Daarna bekijken en bespreken we alle User Stories die wij aantrekkelijk vonden om te gaan maken. Een filter of zoeken functie sprak ons in het eerste oogomslag het meeste aan. Maar na overleg vonden we dit toch te weinig om hiermee een project te beginnen. Daarom kozen we uiteindelijk voor de user story #23 (Als student wil ik een studieplek kunnen reserveren). Deze user story is perfect voor ons omdat het groot genoeg is om voor ons de project op te verdelen tussen 3 taken onderling. Een overzichtspagina (David), een detail pagina (Mohamed) en een succes pagina (Amir).
 
+ 
+
 ## Ontwerpen
 De homepagina:
 <img width="516" alt="image" src="https://user-images.githubusercontent.com/34092733/233953930-bfba53ab-dfc1-415b-9e38-1b4640d09cf4.png">
@@ -41,6 +43,8 @@ De detail pagina:
 De succes pagina:
 <img width="487" alt="image" src="https://user-images.githubusercontent.com/34092733/233954105-91cd2dd7-5e9f-4452-852d-23e5488a38dc.png">
 
+
+Hierbij de Miro link: [https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content](https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content)
 
 ## Bouwen
 
