@@ -27,6 +27,8 @@ We beginnen met het maken van een project board op onze gezamenlijke repository 
 
 Vervolgens plannen we voor de aankomende weken alle standups en reviews en noteer we de planning in onze project board. Maandag 8 mei na de les in de laatste week houden we een code review. Hierin geven we feedback en issues aan elkaars code. Woensdag 10 mei na de les houden we vervolgens een standup. Hierin vertellen we aan elkaar hoe we het samenwerken vonden gaan, wat eventueel beter kan en wat goed is gegaan. 
 
+Daarna bekijken en bespreken we alle User Stories die wij aantrekkelijk vonden om te gaan maken. Een filter of zoeken 
+
 ## Ontwerpen
 De homepagina:
 <img width="516" alt="image" src="https://user-images.githubusercontent.com/34092733/233953930-bfba53ab-dfc1-415b-9e38-1b4640d09cf4.png">
