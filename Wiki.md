@@ -44,6 +44,8 @@ De succes pagina:
 <img width="487" alt="image" src="https://user-images.githubusercontent.com/34092733/233954105-91cd2dd7-5e9f-4452-852d-23e5488a38dc.png">
 
 
+![KEEP YOURSELF SAFE](https://user-images.githubusercontent.com/34092733/234543532-8ebb2716-56bd-4272-ab7a-be2b55b94e3e.jpg)
+
 Hierbij de Miro link: [https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content](https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content)
 
 ## Bouwen
