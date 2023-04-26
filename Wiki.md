@@ -2,10 +2,30 @@
 
 In dit project werken wij, Mohamed en David aan een website voor een opdrachtgever van Oba. 
 
-Deze opdracht gaat over alle fases van de DLC [analyseren
+Deze opdracht gaat over alle fases van de DLC
 
 ## Analyseren
 
+### samenwerken 
+In deze fase bespreken we hoe wij willen gaan samenwerken, wat we precies gaan maken en maken we hiervoor een planning.
+
+We beginnen door deze leertaak te forken en de repository klaar te zetten zodat iedereen met dezelfde codebase kan werken. Daarna vullen we een Teamcanvas in. We beginnen met het individuele deel en bespreken vervolgens onze persoonlijke doelen met elkaar. Vervolgens vullen we als team de andere vlakken van het Teamcanvas in.
+
+Ook maken we afspraken over hoe wij gaan samenwerken:
+
+* Niet vergeten te pushen
+* Niet bang zijn om hulp te vragen mocht je ergens tegen aanlopen
+* Niet aan andermans code zitten zonder overleg
+* Blijf communiceren met elkaar
+* Respecteer elkaar
+* Probeer op school aanwezig te zijn bij standups & reviews
+
+### Planning
+In deze fase bespreken wij als team welke werkzaamheden er zijn, wie wat gaat doen en maken we een planning. 
+
+We beginnen met het maken van een project board op onze gezamenlijke repository om bij te kunnen houden wie wat doet en wanneer en of het gedaan is. 
+
+Vervolgens plannen we voor de aankomende weken alle standups en reviews en noteer we de planning in onze project board. Maandag in de laatste week houden we een code review. Hierin geven we feedback en issues aan elkaars code. Woensdag houden we vervolgens een standup. Hierin vertellen we aan elkaar hoe we het samenwerken vonden gaan, wat eventueel beter kan en wat goed is gegaan. 
 
 ## Ontwerpen
 De homepagina:
