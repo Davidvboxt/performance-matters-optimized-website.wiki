@@ -52,6 +52,36 @@ Hierbij de Miro link: [https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content]
 
 Wij hadden moeite om de details van een geselecteerde vestiging te laten zien. Hierbij hielp Krijn ons doormiddel van een voorbeeld te maken in de api.oba.fdnd.nl/docs. Hierdoor krijgen wij een beter beeld hoe het gebouwd moet worden.
 
+![image](https://user-images.githubusercontent.com/112856021/236804535-7f382887-cbb3-401e-8c8d-d16c4dddda54.png)
+
+Link: https://api.oba.fdnd.nl/docs/vestigingen#get
+
+### Homepage
+
+**Backend**
+In de homepage moet ik de overzicht van alle oba vestigingen laten zien. De gegevens zoals adres, naam en foto van de vestigingen word vest gesteld in een api. Door deze data in onze website te tonen moest ik fetchJson en response.render gebruiken. In de index.js file fetch ik de data van de vestingen uit de api, vervolgens response en render ik het naar de index. Ook geef ik de data een naam genaamd "vestigingen". Dit zorgt voor meer duidelijkheid nu dat we weten wat de data precies inhoud. 
+
+![image](https://user-images.githubusercontent.com/112856021/236804132-ccf82edd-4d98-4b48-b263-30cae723f634.png)
+
+**Frontend**
+Nu dat ik de backend heb gebouwd ga ik over naar de frontend. Dit doe ik onze index.ejs file. Hierin roep ik de gedefineerde data (vestigingen) aan doormiddel van een forEach. In de forEach toon ik de specifieke data van de vestigingen zoals de naam, adres en een image. De naam toon ik in een h2, de adres in een p en de image in een src van een img element. Ook zorg ik ervoor dat je doorgestuurd kan worden naar een detail pagina waarin je een studieplek kan reserveren. Dit deed ik doormiddel van een a met daarin een href naar de detail.ejs. Ook gaf ik hierin de id erin mee om later daarvan de data op te vragen.
+
+![image](https://user-images.githubusercontent.com/112856021/236804245-3cc02878-f670-4d55-9dcd-ff06db2dee52.png)
+
+**Css**
+
+![image](https://user-images.githubusercontent.com/112856021/236803860-d7c516d6-17b9-4ea3-a44b-ae5b76fcbebf.png)
+
+vormgeven dat de overzichtspagina is ook belangerijk om te doen. Dit zorgt er namelijk voor dat de website voor de gebruiker prettiger is om naar te kijken. 
+
+Mijn plan was om de vestingen in een rij van 2 naast elkaar te tonen. Dit deed ik doormiddel van display flex. Flex zorgt ervoor dat het naast elkaar ligt, om er ook voor te zorgen dat het onder elkaar komt moest ik flex-wrap wrap gebruiken. Ook wou ik dat het in het midden  getoond zou worden. 
+
+![image](https://user-images.githubusercontent.com/112856021/236804026-1a21d1d3-8d23-4a6a-8c77-731e8ee3c822.png)
+
+Links zou de gegevens van de vestiging komen te staan (de naam en adres) en recht de image. De image en gegevens wou ik onderscheiden door bepaalde vormgeving. Ik kwam uiteindelijk op het idee om het te onderscheiden met een schuine uitlijning. Dit creeér ik doormiddel van een before. De before defineer ik als het voorwerp dat schuin moet gaan liggen. Dit deed ik door de before een width, height en een transform te geven. In de transform zeg ik dat het moet gaan rotate doormiddel van een translateY en rotate. Dit zorgt ervoor dat het schuin gaat vallen waardoor het een mooie uitlijning maakt tussen de gegevens en image van de vestiging. 
+
+![image](https://user-images.githubusercontent.com/112856021/236803718-ed699889-58ae-4b74-a35e-f10c558c2723.png)
+
 ## Integreren
 
 
