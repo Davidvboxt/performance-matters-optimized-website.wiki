@@ -91,7 +91,7 @@ Links zou de gegevens van de vestiging komen te staan (de naam en adres) en rech
 
 ![codereview](https://user-images.githubusercontent.com/112856021/236811553-24e0443d-1537-4516-874b-1e790d0ff2b3.jpg)
 
-Wij hadden maandag 8-5 afgesproken om met elkaar een code design review te houden. Hierin vertellen we aan elkaar wat elkaars aandachtspunten zijn en eventueel issues wat betreft code.
+Wij hadden maandag 8-5 afgesproken om met elkaar een code design review te houden. Hierin vertellen we aan elkaar wat elkaars aandachtspunten zijn en eventuele issues wat betreft code.
 
 Issues:
 - Alle classes in het engles zetten
