@@ -50,6 +50,7 @@ Hierbij de Miro link: [https://miro.com/app/board/uXjVMPdBpFw=/#tpicker-content]
 
 ## Bouwen
 
+Wij hadden moeite om de details van een geselecteerde vestiging te laten zien. Hierbij hielp Krijn ons doormiddel van een voorbeeld te maken in de api.oba.fdnd.nl/docs. Hierdoor krijgen wij een beter beeld hoe het gebouwd moet worden.
 
 ## Integreren
 
