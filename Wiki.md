@@ -20,7 +20,6 @@ Ook maken we afspraken over hoe wij gaan samenwerken:
 * Respecteer elkaar
 * Probeer op school aanwezig te zijn bij standups & reviews
 * Probeer in css de classes een specifieke naam te geven
-* 
 
 ### Planning
 In deze fase bespreken wij als team welke werkzaamheden er zijn, wie wat gaat doen en maken we een planning. 
