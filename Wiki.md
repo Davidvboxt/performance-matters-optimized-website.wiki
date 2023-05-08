@@ -88,3 +88,11 @@ Links zou de gegevens van de vestiging komen te staan (de naam en adres) en rech
 
 
 ## Testen
+
+![codereview](https://user-images.githubusercontent.com/112856021/236810453-dfd94f84-166e-4c88-b363-39a84b2e44fd.jpg)
+
+Wij hadden maandag 8-5 afgesproken om met elkaar een code design review te houden. Hierin vertellen we aan elkaar wat elkaars aandachtspunten zijn en eventueel issues wat betreft code.
+
+Issues:
+- Alle classes in het engles zetten
+- 
