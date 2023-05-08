@@ -59,16 +59,18 @@ Link: https://api.oba.fdnd.nl/docs/vestigingen#get
 ### Homepage
 
 **Backend**
+
 In de homepage moet ik de overzicht van alle oba vestigingen laten zien. De gegevens zoals adres, naam en foto van de vestigingen word vest gesteld in een api. Door deze data in onze website te tonen moest ik fetchJson en response.render gebruiken. In de index.js file fetch ik de data van de vestingen uit de api, vervolgens response en render ik het naar de index. Ook geef ik de data een naam genaamd "vestigingen". Dit zorgt voor meer duidelijkheid nu dat we weten wat de data precies inhoud. 
 
 ![image](https://user-images.githubusercontent.com/112856021/236804132-ccf82edd-4d98-4b48-b263-30cae723f634.png)
 
 **Frontend**
+
 Nu dat ik de backend heb gebouwd ga ik over naar de frontend. Dit doe ik onze index.ejs file. Hierin roep ik de gedefineerde data (vestigingen) aan doormiddel van een forEach. In de forEach toon ik de specifieke data van de vestigingen zoals de naam, adres en een image. De naam toon ik in een h2, de adres in een p en de image in een src van een img element. Ook zorg ik ervoor dat je doorgestuurd kan worden naar een detail pagina waarin je een studieplek kan reserveren. Dit deed ik doormiddel van een a met daarin een href naar de detail.ejs. Ook gaf ik hierin de id erin mee om later daarvan de data op te vragen.
 
 ![image](https://user-images.githubusercontent.com/112856021/236804245-3cc02878-f670-4d55-9dcd-ff06db2dee52.png)
 
-**Css**
+**CSS**
 
 ![image](https://user-images.githubusercontent.com/112856021/236803860-d7c516d6-17b9-4ea3-a44b-ae5b76fcbebf.png)
 
