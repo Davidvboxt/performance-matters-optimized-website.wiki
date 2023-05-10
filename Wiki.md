@@ -92,3 +92,13 @@ Links zou de gegevens van de vestiging komen te staan (de naam en adres) en rech
 ![codereview](https://user-images.githubusercontent.com/112856021/236811553-24e0443d-1537-4516-874b-1e790d0ff2b3.jpg)
 
 Wij hadden maandag 8-5 afgesproken om met elkaar een code design review te houden. Hierin vertellen we aan elkaar wat elkaars aandachtspunten zijn en eventuele issues wat betreft code.
+
+
+### Lighthouse test
+
+![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/60bbb74d-f891-437b-b0dc-fc7b4faf87fa)
+
+Onze lighthouse score was niet al te goed. We hadden op de button geen alt of name tag dus is het voor screen readers niet al te handig.
+Ook is onze footer niet handig gestructureerd voor screen readers.
+
+![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/1d35fc73-75a7-4c55-923d-ef8bfc9bdd39)
