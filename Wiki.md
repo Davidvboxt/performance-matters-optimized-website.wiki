@@ -55,7 +55,7 @@ Wij hadden moeite om de details van een geselecteerde vestiging te laten zien. H
 
 Link: https://api.oba.fdnd.nl/docs/vestigingen#get
 
-### Homepage
+### Homepage (David)
 
 **Backend**
 
