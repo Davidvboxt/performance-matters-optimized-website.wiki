@@ -96,9 +96,11 @@ Wij hadden maandag 8-5 afgesproken om met elkaar een code design review te houde
 
 ### Lighthouse test
 
-![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/60bbb74d-f891-437b-b0dc-fc7b4faf87fa)
+![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/7d802f5b-50a4-4435-84ad-fbef08a9f835)
 
 Onze lighthouse score was niet al te goed. We hadden op de button geen alt of name tag dus is het voor screen readers niet al te handig.
 Ook is onze footer niet handig gestructureerd voor screen readers.
 
-![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/1d35fc73-75a7-4c55-923d-ef8bfc9bdd39)
+![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/604aaf7e-9235-458e-8d02-11b10a6c8cde)
+
+Voor de performance is het zo dat onze plaatjes veel te groot zijn en moeten op de juiste maten geconstrueerd zijn
