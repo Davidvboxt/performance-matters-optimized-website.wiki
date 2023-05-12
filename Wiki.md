@@ -105,7 +105,19 @@ Ik heb het skelet van de index.js gemaakt en laten werken dat het project gestar
 
 Toen alles werkte ben ik begonnen aan het maken van mijn detail page route, die ziet er zo uit:
 
-<img width="415" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/7ba51f5e-e35d-49c2-86ab-47a06b10f27a">
+```js
+// Maak een route voor de detail pagina
+app.get("/detail", async (request, response) => {
+  let id = request.query.id; 
+  const uniqueUrl = url + "?id=" + id;
+
+    const data = await fetch(uniqueUrl)
+        .then((response) => response.json())
+        .catch((err) => err);
+
+    response.render("detail", data.vestigingen[0]); 
+});
+```
 
 met de let id kon ik de url naar waar hij heen gaat compleet maken zodat elke vestiging zijn eigen ID had en dus ook de gegevens correct worden getoond voor die bepaalde vestiging. Omdat in de data attribuut vestiging zat en daarin nog een array heb ik daar [0] staan zodat hij de gegevens van de eerste item uit de array pakt. Als je dit niet doet werkt het niet of moet je dus in de html bij elke gegeven die je aanroept [0] zetten.
 
