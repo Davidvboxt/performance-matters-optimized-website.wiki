@@ -39,6 +39,9 @@ Wat een beetje verwarrend was is dat we eerst als taken gaven als: "wie doet de 
 
 We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje feedback te geven en zo ook te kunnen zien wat er beter kon. Alleen wat handiger zou zijn is als we de namen bij de issues zouden zetten zodat je voor jezelf weet welke issue bij jou hoort. Omdat we nu natuurlijk in een gezamenlijke git werken moet je nu gaan zoeken welke issue bij jou stukje code hoort.
 
+# Tips & Tops
+
+
 
 
 
