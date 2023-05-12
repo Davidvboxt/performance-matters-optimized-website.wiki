@@ -41,11 +41,11 @@ We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje
 
 # Tips & Tops
 
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/a8e135c5-0834-428b-8505-444f306797fc">
 
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/603ab3be-9be6-4c7e-ab03-e27b793535db">
 
-<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/643a04a9-4df5-464a-8955-d137625277e3">
-
-<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/8b3c4412-ac04-4f42-b663-ae60d0e94eac">
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/52aa198d-d12d-4f67-9026-daab0638cc32">
 
 <img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/e3ddcad9-3fcd-4acb-b67b-038f1baed93f">
 
