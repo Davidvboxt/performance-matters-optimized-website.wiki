@@ -46,8 +46,7 @@ Dit is de mobile versie
 ![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/81859699/84a934ab-2491-464f-863e-cbfd26904b45)
 
 Dit is de desktop versie
-
-<img width="606" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/81859699/313850db-3f68-4d00-89e7-a776af7b60ae">
+<img width="647" alt="Screenshot 2023-05-12 at 11 46 17" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/81859699/a78297e3-759e-40b4-85a9-aa33434dbfc8">
 
 
 ![KEEP YOURSELF SAFE](https://user-images.githubusercontent.com/34092733/234543532-8ebb2716-56bd-4272-ab7a-be2b55b94e3e.jpg)
