@@ -40,7 +40,14 @@ De detail pagina:
 <img width="458" alt="image" src="https://user-images.githubusercontent.com/34092733/233954026-014c337d-df7a-449f-975d-ca3c082852b7.png">
 
 De succes pagina:
-<img width="487" alt="image" src="https://user-images.githubusercontent.com/34092733/233954105-91cd2dd7-5e9f-4452-852d-23e5488a38dc.png">
+
+Dit is de mobile versie
+
+![image](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/81859699/84a934ab-2491-464f-863e-cbfd26904b45)
+
+Dit is de desktop versie
+
+<img width="606" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/81859699/313850db-3f68-4d00-89e7-a776af7b60ae">
 
 
 ![KEEP YOURSELF SAFE](https://user-images.githubusercontent.com/34092733/234543532-8ebb2716-56bd-4272-ab7a-be2b55b94e3e.jpg)
@@ -92,85 +99,11 @@ Ik heb gewerkt aan de detail pagina(detail.ejs). Hierin heb ik een for loop gema
 
 <img width="658" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/afdf992c-6f83-4bd0-b8e0-17f1a731abed">
 
-Ook heb ik in de Form een hidden value met het vestigingenID meegegeven om de push te laten werken:
+Ook heb ik 
 
-<img width="495" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/b17662fd-abc3-4560-94b6-e433a430f450">
 
 
 ** Backend **
-
-Ik heb het skelet van de index.js gemaakt en laten werken dat het project gestart kon worden op de localhost zodat iedereen te werk kon aan de individuele pagina's. Ik ben begonnen met het laten werken van express en de juiste OBA url:
-
-```js
-import express from "express";
-
-const url = "https://api.oba.fdnd.nl/api/v1/vestigingen";
-const urlDefault = "?first=100";
-
-// Maak een nieuwe express app
-const app = express();
-
-// Stel in hoe we express gebruiken
-app.set("view engine", "ejs");
-app.set("views", "./views");
-app.use(express.static("public"));
-
-// Stel de afhandeling van formulieren in
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
-```
-
-Toen alles werkte ben ik begonnen aan het maken van mijn detail page route, die ziet er zo uit:
-
-```js
-// Maak een route voor de detail pagina
-app.get("/detail", async (request, response) => {
-  let id = request.query.id; 
-  const uniqueUrl = url + "?id=" + id;
-
-    const data = await fetch(uniqueUrl)
-        .then((response) => response.json())
-        .catch((err) => err);
-
-    response.render("detail", data.vestigingen[0]); 
-});
-```
-
-met de let id kon ik de url naar waar hij heen gaat compleet maken zodat elke vestiging zijn eigen ID had en dus ook de gegevens correct worden getoond voor die bepaalde vestiging. Omdat in de data attribuut vestiging zat en daarin nog een array heb ik daar [0] staan zodat hij de gegevens van de eerste item uit de array pakt. Als je dit niet doet werkt het niet of moet je dus in de html bij elke gegeven die je aanroept [0] zetten.
-
-Ook heb ik gewerkt aan de POST. Ik heb de juiste url moeten opbouwen om de gepushte gegevens naar de juiste plek te brengen zodat je je gegevens kan inzien in de API. Ook heb ik een IF en ELSE om zo te zien of de push werkt en als het niet werkt wordt je geleid naar een error pagina. 
-
-```js
-//Hiermee reserveer ik en stuur ik data naar de API
-app.post('/success', (request, response) => {
-  //De gestuurde data gaat naar de volgende URL:
-  const postUrl = 'https://api.oba.fdnd.nl/api/v1/'
-  const url = `${postUrl}studieplekReserveringen`
-
-  const newDate = new Date(request.body.beginTijd);
-  request.body.beginTijd = newDate;
-
-  postJson(url, request.body).then((data) => {
-    let newStudiePlekReservering = { ... request.body }
-
-    //In de data zit een data.id Hiermee check ik of er een ID aanwezig is voor een studieplek dat nog niet geresereerd is.
-    if (data.data.id) {
-      response.redirect('success') 
-    } else {
-      //Als het boek al gereserveerd is dan heeft data.data.id geen id meer en krijg je dus een error message.
-      console.log("errorrrs")
-        const errormessage = `${data.message}: Mogelijk komt dit door het id die al bestaat.`;
-        const newData = {
-          error: errormessage,
-          values: newStudiePlekReservering,
-        };
-        //hiermee stuur ik de gebruiker daar de error pagina.
-        response.render("error", newData);
-      }
-      //console.log(JSON.stringify(data.id));
-  })
-})
-```
 
 ** CSS **
 
