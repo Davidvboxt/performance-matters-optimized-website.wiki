@@ -51,7 +51,7 @@ We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje
 
 ## David
 
-<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/e3ddcad9-3fcd-4acb-b67b-038f1baed93f">
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/6990170b-342d-4014-bbe8-2b6c0bb534e5">
 
 
 Mohamed:
