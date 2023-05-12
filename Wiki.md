@@ -88,7 +88,11 @@ Links zou de gegevens van de vestiging komen te staan (de naam en adres) en rech
 
 ** Frontend **
 
-Ik heb gewerkt aan de detail pagina(detail.ejs) 
+Ik heb gewerkt aan de detail pagina(detail.ejs). Hierin heb ik een for loop gemaakt en data opgehaald uit de API om de naam en plaatje te laten zien. Voor het plaatje heb ik de webP datatype gekozen om de performance te verbeteren.
+
+<img width="658" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/afdf992c-6f83-4bd0-b8e0-17f1a731abed">
+
+Ook heb ik 
 
 
 
