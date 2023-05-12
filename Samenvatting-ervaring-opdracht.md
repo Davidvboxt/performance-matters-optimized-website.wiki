@@ -53,5 +53,5 @@ We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje
 
 Mohamed:
 
-<img width="344" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/eb81e88d-31f3-41ec-bcce-b2a68da8d4bf">
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/eb81e88d-31f3-41ec-bcce-b2a68da8d4bf">
 
