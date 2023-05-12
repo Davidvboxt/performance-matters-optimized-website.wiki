@@ -43,5 +43,10 @@ We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje
 
 
 
+![schets-4](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/643a04a9-4df5-464a-8955-d137625277e3)
+![schets-5](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/8b3c4412-ac04-4f42-b663-ae60d0e94eac)
+![schets-1](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/e3ddcad9-3fcd-4acb-b67b-038f1baed93f)
+![schets-2](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/a2ae95c5-ea90-4371-bab2-fef7481df0e7)
+![schets-3](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/bb48125a-c980-4c54-b30e-9de808202ad1)
 
 
