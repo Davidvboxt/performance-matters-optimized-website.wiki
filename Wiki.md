@@ -101,7 +101,24 @@ Ook heb ik in de Form een hidden value met het vestigingenID meegegeven om de pu
 
 Ik heb het skelet van de index.js gemaakt en laten werken dat het project gestart kon worden op de localhost zodat iedereen te werk kon aan de individuele pagina's. Ik ben begonnen met het laten werken van express en de juiste OBA url:
 
-<img width="455" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/05ae88ca-ea87-4c3e-85d0-1ee7b1362c2a">
+```js
+import express from "express";
+
+const url = "https://api.oba.fdnd.nl/api/v1/vestigingen";
+const urlDefault = "?first=100";
+
+// Maak een nieuwe express app
+const app = express();
+
+// Stel in hoe we express gebruiken
+app.set("view engine", "ejs");
+app.set("views", "./views");
+app.use(express.static("public"));
+
+// Stel de afhandeling van formulieren in
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+```
 
 Toen alles werkte ben ik begonnen aan het maken van mijn detail page route, die ziet er zo uit:
 
@@ -120,6 +137,8 @@ app.get("/detail", async (request, response) => {
 ```
 
 met de let id kon ik de url naar waar hij heen gaat compleet maken zodat elke vestiging zijn eigen ID had en dus ook de gegevens correct worden getoond voor die bepaalde vestiging. Omdat in de data attribuut vestiging zat en daarin nog een array heb ik daar [0] staan zodat hij de gegevens van de eerste item uit de array pakt. Als je dit niet doet werkt het niet of moet je dus in de html bij elke gegeven die je aanroept [0] zetten.
+
+Ook heb ik gewerkt aan de POST. Ik heb de juiste url moeten opbouwen om de gepushte gegevens naar de juiste plek te brengen zodat je je gegevens kan inzien in de API. Ook heb ik een IF en ELSE om zo te zien of de push werkt en als het niet werkt wordt je geleid naar een error pagina. 
 
 ```js
 //Hiermee reserveer ik en stuur ik data naar de API
