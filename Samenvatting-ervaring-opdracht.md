@@ -42,11 +42,16 @@ We gaven iedereen issues op de pagina waarop ze gewerkt hadden. Om zo een beetje
 # Tips & Tops
 
 
-![schets-2](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/6b41358c-0020-403b-84da-c19d6d7412cc)
-![schets-3](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/5e5b85c7-93b1-48e6-b645-ee80b785f8dd)
-![schets-1](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/5735f28e-3951-4ba5-8724-581077615077)
 
+![schets-4](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/643a04a9-4df5-464a-8955-d137625277e3)
+![schets-5](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/8b3c4412-ac04-4f42-b663-ae60d0e94eac)
+![schets-1](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/e3ddcad9-3fcd-4acb-b67b-038f1baed93f)
 
 
 ![schets-4](https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/101ca275-2e2c-4c14-8345-4168275565fe)
+
+
+Mohamed:
+
+<img width="344" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/eb81e88d-31f3-41ec-bcce-b2a68da8d4bf">
 
