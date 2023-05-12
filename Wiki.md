@@ -92,11 +92,54 @@ Ik heb gewerkt aan de detail pagina(detail.ejs). Hierin heb ik een for loop gema
 
 <img width="658" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/afdf992c-6f83-4bd0-b8e0-17f1a731abed">
 
-Ook heb ik 
+Ook heb ik in de Form een hidden value met het vestigingenID meegegeven om de push te laten werken:
 
+<img width="495" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/b17662fd-abc3-4560-94b6-e433a430f450">
 
 
 ** Backend **
+
+Ik heb het skelet van de index.js gemaakt en laten werken dat het project gestart kon worden op de localhost zodat iedereen te werk kon aan de individuele pagina's. Ik ben begonnen met het laten werken van express en de juiste OBA url:
+
+<img width="455" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/05ae88ca-ea87-4c3e-85d0-1ee7b1362c2a">
+
+Toen alles werkte ben ik begonnen aan het maken van mijn detail page route, die ziet er zo uit:
+
+<img width="415" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/34092733/7ba51f5e-e35d-49c2-86ab-47a06b10f27a">
+
+met de let id kon ik de url naar waar hij heen gaat compleet maken zodat elke vestiging zijn eigen ID had en dus ook de gegevens correct worden getoond voor die bepaalde vestiging. Omdat in de data attribuut vestiging zat en daarin nog een array heb ik daar [0] staan zodat hij de gegevens van de eerste item uit de array pakt. Als je dit niet doet werkt het niet of moet je dus in de html bij elke gegeven die je aanroept [0] zetten.
+
+```js
+//Hiermee reserveer ik en stuur ik data naar de API
+app.post('/success', (request, response) => {
+  //De gestuurde data gaat naar de volgende URL:
+  const postUrl = 'https://api.oba.fdnd.nl/api/v1/'
+  const url = `${postUrl}studieplekReserveringen`
+
+  const newDate = new Date(request.body.beginTijd);
+  request.body.beginTijd = newDate;
+
+  postJson(url, request.body).then((data) => {
+    let newStudiePlekReservering = { ... request.body }
+
+    //In de data zit een data.id Hiermee check ik of er een ID aanwezig is voor een studieplek dat nog niet geresereerd is.
+    if (data.data.id) {
+      response.redirect('success') 
+    } else {
+      //Als het boek al gereserveerd is dan heeft data.data.id geen id meer en krijg je dus een error message.
+      console.log("errorrrs")
+        const errormessage = `${data.message}: Mogelijk komt dit door het id die al bestaat.`;
+        const newData = {
+          error: errormessage,
+          values: newStudiePlekReservering,
+        };
+        //hiermee stuur ik de gebruiker daar de error pagina.
+        response.render("error", newData);
+      }
+      //console.log(JSON.stringify(data.id));
+  })
+})
+```
 
 ** CSS **
 
