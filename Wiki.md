@@ -84,6 +84,20 @@ Links zou de gegevens van de vestiging komen te staan (de naam en adres) en rech
 ![image](https://user-images.githubusercontent.com/112856021/236803718-ed699889-58ae-4b74-a35e-f10c558c2723.png)
 
 
+### Detail page(Mohamed)
+
+** Frontend **
+
+Ik heb gewerkt aan de detail pagina(detail.ejs) 
+
+
+
+** Backend **
+
+** CSS **
+
+
+
 ## Integreren
 
 
