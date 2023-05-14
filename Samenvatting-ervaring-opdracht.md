@@ -10,6 +10,10 @@ Doordat we een project board gemaakt hadden konden we een overzicht maken van wa
 
 In de team canvas stelden we alle regels vast waar we aan gingen houden zodat het project goed verloopt. Ook gaven we ieder zijn rol en stelden wij onze doelen van het project vast. Hiernaast stelden we ook onze persoonlijke doelen voor het project en streefden we zo naar een succesvolle afronding. Bij het afronden van het project zijn we alle doelen langsgegaan om te kijken of het is gelukt en er dingen niet aan de orde zijn gekomen. Voor ons waren alle doelen aan orde gekomen en waren wij blij met het resultaat. Dit komt omdat we goed communiceerden in het team.
 
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/e04225d3-2b9f-40a8-b5e9-1b658d28a59e">
+
+<img width="600" alt="image" src="https://github.com/Davidvboxt/performance-matters-optimized-website/assets/112856021/bef01e82-da82-44bb-9370-6aabb59807cd">
+
 
 # Ontwerpen
 
